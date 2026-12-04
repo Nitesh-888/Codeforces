@@ -1,0 +1,10 @@
+package CodeForces.ICPC.DataTypes;
+import java.util.Scanner;
+public class A {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String n = sc.next();
+        System.out.println("Hello "+n);
+        sc.close();
+    }
+}
