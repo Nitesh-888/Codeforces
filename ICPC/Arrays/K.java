@@ -1,4 +1,4 @@
-package CodeForces.ICPC.Arrays;
+package ICPC.Arrays;
 /*
 The problem statement says (N) can be up to (10^{6}) (1 million digits). 
 A standard int can only hold up to 9–10 digits, and a long can hold up to 18–19 digits.

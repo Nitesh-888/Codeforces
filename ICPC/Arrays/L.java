@@ -1,4 +1,4 @@
-package CodeForces.ICPC.Arrays;
+package ICPC.Arrays;
 
 import java.util.ArrayList;
 import java.util.Scanner;

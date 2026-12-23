@@ -1,4 +1,4 @@
-package CodeForces.ICPC.Function;
+package ICPC.Function;
 import java.util.Scanner;
 
 public class J {

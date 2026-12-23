@@ -1,4 +1,4 @@
-package CodeForces.ICPC.Loops;
+package ICPC.Loops;
 
 import java.util.Scanner;
 

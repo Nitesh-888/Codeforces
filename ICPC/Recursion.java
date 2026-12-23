@@ -1,4 +1,4 @@
-package CodeForces.ICPC;
+package ICPC;
 import java.util.Scanner;
 
 public class Recursion {

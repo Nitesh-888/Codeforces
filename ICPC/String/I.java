@@ -1,4 +1,4 @@
-package CodeForces.ICPC.String;
+package ICPC.String;
 
 import java.util.Scanner;
 

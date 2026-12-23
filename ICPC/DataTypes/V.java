@@ -1,4 +1,4 @@
-package CodeForces.ICPC.DataTypes;
+package ICPC.DataTypes;
 
 import java.util.Scanner;
 

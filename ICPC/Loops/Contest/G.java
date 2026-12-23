@@ -1,4 +1,4 @@
-package CodeForces.ICPC.Loops.Contest;
+package ICPC.Loops.Contest;
 
 import java.util.ArrayList;
 import java.util.Scanner;
